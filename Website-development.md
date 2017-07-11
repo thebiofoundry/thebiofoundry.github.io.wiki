@@ -2,7 +2,7 @@ Welcome to the thebiofoundry.github.io wiki!
 
 - font: Arial
 - 7 headers, same as biofoundry + teaching
-- color pallet
+- color pallette : #3b8787 (light teal; has large yellow tone) ; #0c486c (dark bblue)
 - using modal popup for research AND members
 
 
